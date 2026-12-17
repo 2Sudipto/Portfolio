@@ -2,7 +2,7 @@
 (() => {
   /* RJ45: T568B order, pins 1–8 */
   const W=[['s-o','White-orange'],['#E8771E','Orange'],['s-g','White-green'],['#2463D1','Blue'],['s-b','White-blue'],['#23945A','Green'],['s-n','White-brown'],['#85563A','Brown']];
-  const ns='http://www.w3.org/2000/svg', g=document.getElementById('wires'), c=document.getElementById('contacts'), p=document.getElementById('pins');
+  const ns='http://www.w3.org/2000/svg', g=document.getElementById('wires'), c=document.getElementById('contacts'), p=document.getElementById('pins'), sp=document.getElementById('springs');
   W.forEach(([col,name],i)=>{
     const x=89+26*i, jx=145+10*i;
     const path=document.createElementNS(ns,'path');
@@ -13,9 +13,20 @@
     path.innerHTML=`<title>Pin ${i+1}: ${name}</title>`;
     g.appendChild(path);
     c.insertAdjacentHTML('beforeend',`<rect class="contact" x="${x-5}" y="50" width="10" height="38" rx="1.5" style="--d:${i*0.07}s"/>`);
-    p.insertAdjacentHTML('beforeend',`<text class="pin" x="${x}" y="30">${i+1}</text>`);
+    p.insertAdjacentHTML('beforeend',`<text class="pin" x="${x}" y="28">${i+1}</text>`);
+    sp.insertAdjacentHTML('beforeend',`<path class="spring" d="M${x-3} 40l6 13"/>`);
   });
-  requestAnimationFrame(()=>document.getElementById('plug').classList.add('lit'));
+  /* wires draw in, then the plug seats into Gi0/1 and the link comes up */
+  const plug=document.getElementById('plug'), still=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  requestAnimationFrame(()=>plug.classList.add('lit'));
+  setTimeout(()=>plug.classList.add('seated'), still?0:1900);
+
+  /* cable tester in Experience: trace the wire map once it scrolls into view */
+  const tester=document.getElementById('tester');
+  if(tester){
+    if(still||!('IntersectionObserver' in window)) tester.classList.add('run');
+    else new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){tester.classList.add('run');o.disconnect()}}),{threshold:.5}).observe(tester);
+  }
 
   /* nav rule once scrolled */
   const nav=document.getElementById('nav');
@@ -47,8 +58,8 @@
         if(h1)a.querySelector('h3').textContent=h1.replace(/^day\s*\d+\s*-\s*/i,'');
         const body=md.split(/^##\s+overview\s*$/im)[1]||md;
         const para=body.split(/\n\s*\n/).map(t=>t.trim()).find(t=>t&&!/^[#<|`!-]/.test(t)&&!/^this lab was completed/i.test(t));
-        a.querySelector('.lab-sum').textContent=para?clip(para.replace(/[*_`]/g,'')):'A new CCNA lab write-up.';
-      }catch(_){a.querySelector('.lab-sum').textContent='A new CCNA lab write-up.'}
+        a.querySelector('.lab-sum').textContent=para?clip(para.replace(/[*_`]/g,'')):'A new networking lab write-up.';
+      }catch(_){a.querySelector('.lab-sum').textContent='A new networking lab write-up.'}
     }
   }
   if(grid&&gh.user&&gh.labsRepo)syncLabs().catch(()=>{});

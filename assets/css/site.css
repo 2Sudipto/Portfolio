@@ -48,12 +48,41 @@
   .wire{fill:none;stroke-width:12;stroke-linecap:butt}
   .contact{fill:#D9DDE0;transition:fill .4s ease}
   .lit .contact{fill:var(--gold)}
-  .pin{font:500 12px "Instrument Sans";fill:var(--muted);text-anchor:middle}
+  .pin{font:500 12px "Instrument Sans";fill:#8794A0;text-anchor:middle}
+  /* switch port Gi0/1 */
+  .spring{fill:none;stroke:var(--gold);stroke-width:2.5;stroke-linecap:round}
+  .port-name{font:600 15px "Instrument Sans";letter-spacing:.06em;fill:#CDD3D7}
+  .led-link{fill:#2FD07A;transition:fill .2s ease .65s}
+  .led-act{fill:#3A4652}
+  .seated .led-act{animation:act 2.6s steps(1) infinite 1s}
+  @keyframes act{0%{fill:#F59A3C}6%{fill:#3A4652}11%{fill:#F59A3C}15%{fill:#3A4652}38%{fill:#F59A3C}41%{fill:#3A4652}62%{fill:#F59A3C}66%{fill:#3A4652}71%{fill:#F59A3C}74%{fill:#3A4652}}
+  .plug .up{display:block;color:var(--green);font-weight:600;margin-bottom:2px;transition:opacity .4s ease .7s}
+  .js .plug:not(.seated) .led-link{fill:#3A4652}
+  .js .plug:not(.seated) .up{opacity:0}
   @media (prefers-reduced-motion:no-preference){
     .js .wire{stroke-dasharray:1;stroke-dashoffset:1}
     .js .lit .wire{animation:draw 1.1s cubic-bezier(.6,0,.2,1) forwards}
     @keyframes draw{to{stroke-dashoffset:0}}
     .lit .contact{transition-delay:calc(1s + var(--d,0s))}
+    .plug-body{transition:transform .75s cubic-bezier(.6,0,.2,1)}
+    .js .plug:not(.seated) .plug-body{transform:translateY(84px)}
+  }
+  @media (prefers-reduced-motion:reduce){.seated .led-act{animation:none;fill:#F59A3C}}
+
+  /* cable tester (Experience) */
+  .tester{margin-top:36px;max-width:230px}
+  .tester svg{width:100%;height:auto}
+  .tester figcaption{font-size:14px;color:var(--muted);margin-top:12px;line-height:1.5;max-width:28ch}
+  .tester text{font-family:"Instrument Sans",system-ui,sans-serif}
+  .tw{transform-box:fill-box;transform-origin:50% 0}
+  .tp{fill:#0F1A24;stroke:#5E6B76;stroke-width:1.5}
+  .tester.run .tp{fill:#2FD07A;stroke:#2FD07A}
+  @media (prefers-reduced-motion:no-preference){
+    .js .tester:not(.run) .tw{transform:scaleY(0)}
+    .js .tester:not(.run) .tpass{opacity:0}
+    .tw{transition:transform .32s ease var(--d)}
+    .tp{transition:fill .2s ease calc(var(--d) + .3s),stroke .2s ease calc(var(--d) + .3s)}
+    .tpass{transition:opacity .4s ease 3.1s}
   }
 
   /* sections */
