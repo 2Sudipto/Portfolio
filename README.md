@@ -25,9 +25,9 @@ Then open http://localhost:5317.
 
 ## Common updates
 
-**Add a new CCNA lab.** Push a new Markdown file to `2Sudipto/CCNA-LABS` named like `Day 04 - Your Title.md`. It shows up in the Labs section automatically, with its first image, its overview paragraph and a "Read the write-up" link. To give it hand-written text instead, copy one of the `<article data-lab-file="...">` blocks inside `#lab-grid` in `index.html` and set `data-lab-file` to the exact file name.
+**Add a new CCNA lab.** Push a new Markdown file to `2Sudipto/networking-labs` named like `Day 04 - Your Title.md`. It shows up in the Labs section automatically, with its first image, its overview paragraph and a "Read the write-up" link. To give it hand-written text instead, copy one of the `<article data-lab-file="...">` blocks inside `#lab-grid` in `index.html` and set `data-lab-file` to the exact file name.
 
-**Make the contact form deliver messages.** Right now the form opens the visitor's email app with the message filled in. To receive messages directly:
+**Make the contact form deliver messages.** Right now the form opens Gmail in a new tab with the message filled in. To receive messages directly:
 1. Create a free form at https://formspree.io.
 2. Paste its endpoint into `assets/js/config.js`, for example `formEndpoint: "https://formspree.io/f/abcdwxyz"`.
 

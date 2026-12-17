@@ -62,7 +62,7 @@
     if(bad.length){bad[0].focus();return}
     if(F.company.value)return;
     const d={name:F.name.value.trim(),email:F.email.value.trim(),message:F.message.value.trim()};
-    if(!cfg.formEndpoint){location.href=`mailto:${cfg.email||'sudiptohalder505@gmail.com'}?subject=${encodeURIComponent('Message from '+d.name)}&body=${encodeURIComponent(d.message+'\n\n'+d.name+', '+d.email)}`;st.className='status ok';st.textContent='Your email app should open with the message ready to send.';return}
+    if(!cfg.formEndpoint){const u=`https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent(cfg.email||'sudiptohalder505@gmail.com')}&su=${encodeURIComponent('Message from '+d.name)}&body=${encodeURIComponent(d.message+'\n\n'+d.name+', '+d.email)}`;const w=window.open(u,'_blank');if(w)w.opener=null;else location.href=u;st.className='status ok';st.textContent='Gmail should open in a new tab with your message ready to send.';return}
     try{const r=await fetch(cfg.formEndpoint,{method:'POST',headers:{Accept:'application/json','Content-Type':'application/json'},body:JSON.stringify(d)});if(!r.ok)throw 0;f.reset();st.className='status ok';st.textContent='Message sent. I’ll reply by email.'}
     catch{st.textContent='The message didn’t send. Email me directly at sudiptohalder505@gmail.com.'}
   });
