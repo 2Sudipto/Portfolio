@@ -1,8 +1,5 @@
-# Private notes and local tooling: not part of the public site
 portfolio-content.md
 .claude/
 preview/
-
-# Old design files, only used by the previews
 assets/css/styles.css
 assets/js/main.js

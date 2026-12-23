@@ -3,331 +3,134 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Sudipto Halder | Network & Cybersecurity Student, New York</title>
-<meta name="description" content="Sudipto Halder builds and secures Cisco networks and works as an IT support technician with Cisco NetRiders in New York. SkillsUSA NY State Cybersecurity Champion and CyberPatriot Cisco lead.">
+<title>Sudipto Halder | Networking and cybersecurity</title>
+<meta name="description" content="Sudipto Halder is a student in New York who builds and secures Cisco networks. 2026 SkillsUSA New York State cybersecurity champion and CyberPatriot Cisco lead, looking for an internship in networking or cybersecurity.">
 <meta name="author" content="Sudipto Halder">
-<meta name="theme-color" content="#EDF0F1">
+<meta name="theme-color" content="#E9ECF0">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Sudipto Halder | Network & Cybersecurity Student">
-<meta property="og:description" content="I build Cisco networks, lock them down, and keep a whole school's laptops running. Networking labs, competition record and verified certifications.">
+<meta property="og:title" content="Sudipto Halder | Networking and cybersecurity">
+<meta property="og:description" content="I build networks and defend them. See my Cisco labs, cybersecurity competition results and certifications.">
 <meta name="twitter:card" content="summary">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Person","name":"Sudipto Halder",
- "jobTitle":"IT Support Technician and Network & Cybersecurity Student",
- "address":{"@type":"PostalAddress","addressLocality":"Brooklyn","addressRegion":"NY","addressCountry":"US"},
- "alumniOf":{"@type":"HighSchool","name":"Thomas A. Edison Career and Technical Education High School"},
- "email":"sudiptohalder505@gmail.com",
- "sameAs":["https://www.linkedin.com/in/sudipto-halder-06039a343/","https://github.com/2Sudipto","https://www.credly.com/users/sudipto-halder.95151db9"]}
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Sudipto Halder",
+  "jobTitle": "Cybersecurity Student and IT Support Technician",
+  "email": "sudiptohalder505@gmail.com",
+  "address": {"@type": "PostalAddress", "addressLocality": "Brooklyn", "addressRegion": "NY", "addressCountry": "US"},
+  "affiliation": {"@type": "HighSchool", "name": "Thomas A. Edison Career and Technical Education High School"},
+  "sameAs": ["https://www.linkedin.com/in/sudipto-halder-06039a343/", "https://github.com/2Sudipto", "https://www.credly.com/users/sudipto-halder.95151db9"]
+}
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wdth,wght@75..100,400..700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css?v=3">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/site.css?v=9">
+<script>
+document.documentElement.classList.add('live');
+addEventListener('error', event => {
+  const harmless = event.message && event.message.includes('ResizeObserver');
+  if (!harmless && (event.target === window || event.target.tagName === 'SCRIPT')) document.documentElement.classList.remove('live');
+}, true);
+</script>
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  }
+}
+</script>
 </head>
-<body>
-<script>document.documentElement.classList.add('js')</script>
+<body class="home">
+<a class="skip" href="#main">Skip to content</a>
 
-<header class="nav" id="nav">
-  <div class="wrap">
-    <a class="brand" href="#top">Sudipto Halder</a>
-    <ul>
-      <li><a href="#labs">Labs</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#record">Record</a></li>
-      <li><a href="#about">About</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-    <a class="btn line sm" href="assets/resume/Sudipto_Halder_Resume.pdf" download><svg viewBox="0 0 24 24"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Resume</a>
-  </div>
+<header class="top">
+  <a href="#top">Sudipto Halder</a>
+  <nav aria-label="Main">
+    <a href="#labs">Labs</a>
+    <a href="assets/resume/Sudipto_Halder_Resume.pdf">Resume</a>
+    <a href="#contact">Contact</a>
+  </nav>
 </header>
 
-<main id="top">
-  <section class="hero">
-    <div class="wrap">
-      <div>
-        <p class="avail"><i aria-hidden="true"></i>Open to IT support and networking internships in New York</p>
-        <h1>Sudipto<br>Halder</h1>
-        <p class="lede">I build Cisco networks, lock them down, and keep a whole school's laptops running.</p>
-        <div class="cta">
-          <a class="btn solid" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sudiptohalder505@gmail.com" target="_blank" rel="noopener">Email me</a>
-          <a class="btn line" href="#labs">See my labs</a>
-        </div>
-        <dl class="proof">
-          <dt>Now</dt><dd>IT Support Technician, Cisco NetRiders, since 2024</dd>
-          <dt>CyberPatriot 19</dt><dd>1st in the nation, State Round, Gold Division</dd>
-          <dt>SkillsUSA 2026</dt><dd>New York State Cybersecurity Champion</dd>
-          <dt>Certified</dt><dd>Cisco CCST Cybersecurity, CompTIA Tech+, and 3 more</dd>
-        </dl>
-      </div>
+<div class="stage"><canvas id="gl" role="img" aria-label="An equipment rack holding a ThinkPad, a Cisco ISR 4331 router, a Cisco Catalyst 2960 switch, a patch panel, a FortiGate 100F firewall, a server and a battery backup"></canvas></div>
 
-      <figure class="plug" id="plug">
-        <svg viewBox="0 -48 360 588" role="img" aria-labelledby="plug-t">
-          <title id="plug-t">An RJ45 plug wired to the T568B standard, seated in switch port Gi0/1 with its link light on</title>
-          <defs>
-            <pattern id="s-o" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="14" height="14" fill="#F7F8F8"/><rect width="6" height="14" fill="#E8771E"/></pattern>
-            <pattern id="s-g" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="14" height="14" fill="#F7F8F8"/><rect width="6" height="14" fill="#23945A"/></pattern>
-            <pattern id="s-b" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="14" height="14" fill="#F7F8F8"/><rect width="6" height="14" fill="#2463D1"/></pattern>
-            <pattern id="s-n" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="14" height="14" fill="#F7F8F8"/><rect width="6" height="14" fill="#85563A"/></pattern>
-            <clipPath id="plug-clip"><rect x="-20" y="-48" width="400" height="588"/></clipPath>
-          </defs>
-          <!-- inside of the switch port, behind the plug -->
-          <rect x="56" y="40" width="248" height="64" fill="#DCE1E4"/>
-          <g clip-path="url(#plug-clip)">
-            <g class="plug-body">
-              <g id="wires"></g>
-              <!-- boot and jacket -->
-              <path d="M120 318h120l-14 70h-92z" fill="rgba(11,22,34,.07)" stroke="#2B3946" stroke-width="1.5"/>
-              <rect x="134" y="388" width="92" height="152" rx="4" fill="#2B3946"/>
-              <!-- clear plug body -->
-              <path d="M62 44h236v262a14 14 0 0 1-14 14H76a14 14 0 0 1-14-14z" fill="rgba(247,248,248,.35)" stroke="#2B3946" stroke-width="1.5"/>
-              <path d="M62 104h236" stroke="#2B3946" stroke-width="1" opacity=".35"/>
-              <g id="contacts"></g>
-            </g>
-          </g>
-          <!-- switch port Gi0/1, drawn over the plug so the plug seats into it -->
-          <g class="port">
-            <path d="M20 -44H340A12 12 0 0 1 352 -32V104H304V40H56V104H8V-32A12 12 0 0 1 20 -44Z" fill="#1F2A35"/>
-            <g id="springs"></g>
-            <g id="pins"></g>
-            <text class="port-name" x="30" y="-12">Gi0/1</text>
-            <circle class="led-link" cx="300" cy="-17" r="6"/>
-            <circle class="led-act" cx="326" cy="-17" r="6"/>
-          </g>
-        </svg>
-        <figcaption><span class="up">Gi0/1 is up, line protocol is up.</span> The T568B pinout, pins 1 to 8. Building and testing cables like this is part of my job.</figcaption>
-      </figure>
+<main id="main">
+  <section data-view id="top">
+    <h1>I build networks and defend them.</h1>
+    <p class="lede">I'm a student, a New York State cybersecurity champion and my CyberPatriot team's Cisco lead. I'm looking for an internship in networking, network security or cybersecurity.</p>
+    <div class="links actions">
+      <a class="btn" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sudiptohalder505@gmail.com" target="_blank" rel="noopener">Email me</a>
+      <a href="assets/resume/Sudipto_Halder_Resume.pdf" download>Download resume</a>
     </div>
   </section>
 
-  <section class="sec" id="labs">
-    <div class="wrap">
-      <div class="side">
-        <h2>Networking labs</h2>
-        <p>Designed in Cisco Packet Tracer, rebuilt on physical Cisco routers and switches with my teacher, and written up with the configs and the proof.</p>
-      </div>
-      <div>
-        <article class="lab-feature" data-lab-file="Day 02 - Static Routing Between Two Sites (NY and NJ).md">
-          <div class="shot"><img src="https://github.com/user-attachments/assets/494db151-1197-45a8-8ad5-5c73d00149a9" alt="Packet Tracer topology: NY and NJ routers joined by a serial WAN link, each serving two department LANs" loading="lazy"></div>
-          <p class="lab-n">Lab 02</p>
-          <h3>Connecting a New York office to a New Jersey office</h3>
-          <p>Two sites, four department LANs and one serial WAN link. I routed every LAN to every other with static routes in both directions, then hardened each device so only authorized admins and machines get in.</p>
-          <ul class="did">
-            <li>Static routes both ways across a /30 serial link</li>
-            <li>SSH version 2 only, with RSA 2048-bit keys</li>
-            <li>Telnet refused on every VTY line</li>
-            <li>Sticky-MAC port security that shuts down unknown devices</li>
-          </ul>
-          <div class="links">
-            <a href="lab.html?file=Day%2002%20-%20Static%20Routing%20Between%20Two%20Sites%20(NY%20and%20NJ).md">Read the write-up</a>
-            <a href="https://github.com/2Sudipto/networking-labs" target="_blank" rel="noopener">View on GitHub</a>
-          </div>
-        </article>
-
-        <div class="lab-pair" id="lab-grid">
-          <article data-lab-file="Day 01 - Basic Switch and PC Connectivity.md">
-            <div class="shot"><img src="https://github.com/user-attachments/assets/184e9a65-f272-4544-a375-c568e203f016" alt="Topology: two switches each connected to a PC" loading="lazy"></div>
-            <p class="lab-n">Lab 01</p>
-            <h3>Basic switch and PC connectivity</h3>
-            <p>A switch configured from a blank slate: secure passwords, console login, a login banner and a management address.</p>
-            <div class="links"><a href="lab.html?file=Day%2001%20-%20Basic%20Switch%20and%20PC%20Connectivity.md">Read the write-up</a></div>
-          </article>
-          <article data-lab-file="Day 03 - Analyzing Traffic.md">
-            <div class="shot"><img src="https://github.com/user-attachments/assets/c998de80-15d9-4f17-b936-951610e8cf15" alt="Topology: two routers joining a LAN and a point-to-point link" loading="lazy"></div>
-            <p class="lab-n">Lab 03</p>
-            <h3>Following traffic hop by hop</h3>
-            <p>Packets traced through simulation mode to see what each layer adds, plus OSPF hellos and a full DHCP exchange.</p>
-            <div class="links"><a href="lab.html?file=Day%2003%20-%20Analyzing%20Traffic.md">Read the write-up</a></div>
-          </article>
-        </div>
-        <p class="more">New labs appear here as I publish them on <a href="https://github.com/2Sudipto/networking-labs" target="_blank" rel="noopener">GitHub</a>.</p>
-      </div>
+  <section data-view id="labs">
+    <h2>Networks that only let the right people in.</h2>
+    <p>I design labs in Packet Tracer, then build them on physical Cisco routers and switches with my teacher. Start with the <a href="lab.html?file=Day%2002%20-%20Static%20Routing%20Between%20Two%20Sites%20(NY%20and%20NJ).md">network that joins a New York office to one in New Jersey</a>. Static routes carry the traffic, admins can only connect over SSH, and a switch port shuts itself down when an unknown device plugs in.</p>
+    <div class="links">
+      <a href="lab.html?file=Day%2003%20-%20Analyzing%20Traffic.md">Inspecting packets hop by hop</a>
+      <a href="lab.html?file=Day%2001%20-%20Basic%20Switch%20and%20PC%20Connectivity.md">Setting up a switch from scratch</a>
+      <a href="https://github.com/2Sudipto/networking-labs" target="_blank" rel="noopener">All labs on GitHub</a>
     </div>
   </section>
 
-  <section class="sec" id="experience">
-    <div class="wrap">
-      <div class="side">
-        <h2>Experience</h2>
-        <p>Real users, real tickets and real competition clocks.</p>
-        <figure class="tester" id="tester">
-          <svg viewBox="0 0 360 470" role="img" aria-labelledby="tester-t">
-            <title id="tester-t">A cable tester wire map: pins 1 to 8 each connect straight through in T568B order, and the result is PASS</title>
-            <defs>
-              <pattern id="t-o" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="12" height="12" fill="#F7F8F8"/><rect width="5" height="12" fill="#E8771E"/></pattern>
-              <pattern id="t-g" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="12" height="12" fill="#F7F8F8"/><rect width="5" height="12" fill="#23945A"/></pattern>
-              <pattern id="t-b" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="12" height="12" fill="#F7F8F8"/><rect width="5" height="12" fill="#2463D1"/></pattern>
-              <pattern id="t-n" width="12" height="12" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="12" height="12" fill="#F7F8F8"/><rect width="5" height="12" fill="#85563A"/></pattern>
-            </defs>
-            <rect x="10" y="6" width="340" height="458" rx="28" fill="#1F2A35"/>
-            <rect x="34" y="32" width="292" height="330" rx="12" fill="#0F1A24"/>
-            <g font-size="15" font-weight="600" letter-spacing="1.5" fill="#8FA3B5">
-              <text x="56" y="66">WIRE MAP</text><text x="304" y="66" text-anchor="end">T568B</text>
-            </g>
-            <g font-size="15" font-weight="600" fill="#CDD3D7" text-anchor="middle">
-              <text x="68" y="100">1</text><text x="100" y="100">2</text><text x="132" y="100">3</text><text x="164" y="100">4</text><text x="196" y="100">5</text><text x="228" y="100">6</text><text x="260" y="100">7</text><text x="292" y="100">8</text>
-              <text x="68" y="300">1</text><text x="100" y="300">2</text><text x="132" y="300">3</text><text x="164" y="300">4</text><text x="196" y="300">5</text><text x="228" y="300">6</text><text x="260" y="300">7</text><text x="292" y="300">8</text>
-            </g>
-            <rect class="tw" style="--d:0s"    x="63"  y="122" width="10" height="148" fill="url(#t-o)"/>
-            <rect class="tw" style="--d:.32s"  x="95"  y="122" width="10" height="148" fill="#E8771E"/>
-            <rect class="tw" style="--d:.64s"  x="127" y="122" width="10" height="148" fill="url(#t-g)"/>
-            <rect class="tw" style="--d:.96s"  x="159" y="122" width="10" height="148" fill="#2463D1"/>
-            <rect class="tw" style="--d:1.28s" x="191" y="122" width="10" height="148" fill="url(#t-b)"/>
-            <rect class="tw" style="--d:1.6s"  x="223" y="122" width="10" height="148" fill="#23945A"/>
-            <rect class="tw" style="--d:1.92s" x="255" y="122" width="10" height="148" fill="url(#t-n)"/>
-            <rect class="tw" style="--d:2.24s" x="287" y="122" width="10" height="148" fill="#85563A"/>
-            <g fill="#CDD3D7">
-              <circle cx="68" cy="116" r="7"/><circle cx="100" cy="116" r="7"/><circle cx="132" cy="116" r="7"/><circle cx="164" cy="116" r="7"/>
-              <circle cx="196" cy="116" r="7"/><circle cx="228" cy="116" r="7"/><circle cx="260" cy="116" r="7"/><circle cx="292" cy="116" r="7"/>
-            </g>
-            <circle class="tp" style="--d:0s"    cx="68"  cy="276" r="7"/>
-            <circle class="tp" style="--d:.32s"  cx="100" cy="276" r="7"/>
-            <circle class="tp" style="--d:.64s"  cx="132" cy="276" r="7"/>
-            <circle class="tp" style="--d:.96s"  cx="164" cy="276" r="7"/>
-            <circle class="tp" style="--d:1.28s" cx="196" cy="276" r="7"/>
-            <circle class="tp" style="--d:1.6s"  cx="228" cy="276" r="7"/>
-            <circle class="tp" style="--d:1.92s" cx="260" cy="276" r="7"/>
-            <circle class="tp" style="--d:2.24s" cx="292" cy="276" r="7"/>
-            <g class="tpass">
-              <path d="M128 334l10 10 19-21" fill="none" stroke="#2FD07A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-              <text x="170" y="343" font-size="24" font-weight="700" letter-spacing="4" fill="#2FD07A">PASS</text>
-            </g>
-            <circle cx="180" cy="414" r="30" fill="#2B3946" stroke="#3A4652" stroke-width="2"/>
-            <text x="180" y="420" font-size="15" font-weight="600" letter-spacing="2" fill="#CDD3D7" text-anchor="middle">TEST</text>
-          </svg>
-          <figcaption>Every cable I build gets tested pin by pin before anyone uses it.</figcaption>
-        </figure>
-      </div>
-      <div>
-        <article class="job">
-          <p class="when">2024 to now</p>
-          <div>
-            <h3>IT Support Technician</h3>
-            <p class="org">Cisco NetRiders, Thomas A. Edison CTE High School</p>
-            <ul>
-              <li>Resolve 15 or more help desk tickets a week for students and staff, and log every one</li>
-              <li>Configured and deployed more than 500 laptops across classrooms, and track device assignments and inventory</li>
-              <li>Replace failed laptop parts and support mini PCs and Promethean boards</li>
-              <li>Troubleshoot connectivity, IP conflicts and wireless access points, and build and test Ethernet cables</li>
-              <li>Fix software problems including AutoCAD, roll out OS updates and security patches, and repair networked printers</li>
-            </ul>
-          </div>
-        </article>
-        <article class="job">
-          <p class="when">2025 to now</p>
-          <div>
-            <h3>Cisco Networking Lead</h3>
-            <p class="org">CyberPatriot, the National Youth Cyber Defense Competition</p>
-            <ul>
-              <li>Own the team's Cisco networking portion: 29.33 out of 30 across Rounds 1 and 2, quiz and configuration combined</li>
-              <li>Harden Windows and Linux systems against the clock, fixing vulnerabilities and enforcing security policy</li>
-            </ul>
-          </div>
-        </article>
-        <article class="job">
-          <p class="when">Workshop</p>
-          <div>
-            <h3>Linux Debugging Lab Lead</h3>
-            <p class="org">Bank Street Cybersecurity Learning Community</p>
-            <ul><li>Led the hands-on Linux debugging lab when our cybersecurity students taught NYC principals and teachers</li></ul>
-          </div>
-        </article>
-        <article class="job">
-          <p class="when">Class of 2027</p>
-          <div>
-            <h3>Thomas A. Edison CTE High School</h3>
-            <p class="org">Information Technology and Cybersecurity program, New York</p>
-            <ul><li>96+ GPA, Gold Honor Roll, CTE endorsement</li><li>AP Computer Science A, IT Networking, IT Security, IT Fundamentals</li></ul>
-          </div>
-        </article>
-      </div>
-    </div>
+  <section data-view id="competitions">
+    <h2>First in New York State, twice.</h2>
+    <ul class="results">
+      <li><b>1st</b><span>SkillsUSA Cybersecurity 2026, New York State. I was also New York City champion and competed at Nationals.</span></li>
+      <li><b>1st</b><span>CyberPatriot 19 State Round, Gold Division, New York State. I lead my team's Cisco networking, and I find and fix vulnerabilities on Windows and Linux. Our season is still going.</span></li>
+      <li><b>2nd</b><span>CyberPatriot 18, New York State, with my team.</span></li>
+      <li><b>2nd</b><span>St. John's University CTF, sponsored by Hack The Box. My team took on digital forensics, OSINT and web hacking.</span></li>
+    </ul>
   </section>
 
-  <section class="sec" id="record">
-    <div class="wrap">
-      <div class="side">
-        <h2>Record</h2>
-        <p>Competitions where the systems are broken on purpose and the timer is running.</p>
-      </div>
-      <div>
-        <div class="rec"><span class="place">1st</span><div><h3>In the nation, CyberPatriot 19</h3><p>State Round, Gold Division, with my team</p></div></div>
-        <div class="rec"><span class="place">1st</span><div><h3>New York State Champion, SkillsUSA Cybersecurity</h3><p>2026. Also NYC Champion, and competed at Nationals.</p></div></div>
-        <div class="rec"><span class="place">2nd</span><div><h3>New York State, CyberPatriot 18</h3><p>Team placement</p></div></div>
-        <div class="rec"><span class="place">2nd</span><div><h3>St. John's University CTF</h3><p>Sponsored by Hack The Box. Forensics, OSINT and web challenges.</p></div></div>
-
-        <div class="certs">
-          <h3>Certifications</h3>
-          <div class="cert"><img src="https://images.credly.com/images/fb647b84-b5ee-44fc-979f-24dd67bf6703/image.png" alt="" loading="lazy"><div><b>Cisco Certified Support Technician: Cybersecurity</b><span>Cisco, May 2026</span></div><a href="https://www.credly.com/badges/353374a4-908e-479b-8e47-66fd3ed7397e/public_url" target="_blank" rel="noopener">Verify</a></div>
-          <div class="cert"><img src="https://images.credly.com/images/fa85b446-fcbf-44c0-991f-064d37ae7a6f/ITS-Badges_Network-Security_1200px.png" alt="" loading="lazy"><div><b>IT Specialist: Network Security</b><span>Certiport, March 2026</span></div><a href="https://www.credly.com/badges/eb992424-f520-40ce-88e7-ad3a891bd3c9/public_url" target="_blank" rel="noopener">Verify</a></div>
-          <div class="cert"><img src="https://images.credly.com/images/6713c2e4-0562-4a4f-ad1b-27a0069491d8/ITS-Badges_Networking_1200px.png" alt="" loading="lazy"><div><b>IT Specialist: Networking</b><span>Certiport, February 2026</span></div><a href="https://www.credly.com/badges/944e410a-9bdf-41cb-892d-c3239313eb73/public_url" target="_blank" rel="noopener">Verify</a></div>
-          <div class="cert"><img src="https://images.credly.com/images/d358c04b-d081-424f-8221-d5d63f76c144/blob" alt="" loading="lazy"><div><b>CompTIA Tech+</b><span>CompTIA, June 2025</span></div><a href="https://www.credly.com/badges/f487f021-2fb4-4ae4-b478-fc3041f730cc/public_url" target="_blank" rel="noopener">Verify</a></div>
-          <div class="cert"><span class="ph">THM</span><div><b>Pre Security</b><span>TryHackMe, February 2026. Top 10% globally, 64 rooms.</span></div><a href="https://tryhackme.com/certificate/THM-KGO83LHV8D" target="_blank" rel="noopener">Verify</a></div>
-          <p class="studying">Studying now for CCNA, Security+, Network+ and A+, aiming to test in 2027.</p>
-        </div>
-      </div>
-    </div>
+  <section data-view id="certifications">
+    <h2>Certified in networking and security.</h2>
+    <ul class="certs">
+      <li><a href="https://www.credly.com/badges/353374a4-908e-479b-8e47-66fd3ed7397e/public_url" target="_blank" rel="noopener">Cisco CCST Cybersecurity</a><span>May 2026</span></li>
+      <li><a href="https://www.credly.com/badges/eb992424-f520-40ce-88e7-ad3a891bd3c9/public_url" target="_blank" rel="noopener">IT Specialist: Network Security</a><span>March 2026</span></li>
+      <li><a href="https://www.credly.com/badges/944e410a-9bdf-41cb-892d-c3239313eb73/public_url" target="_blank" rel="noopener">IT Specialist: Networking</a><span>February 2026</span></li>
+      <li><a href="https://tryhackme.com/certificate/THM-KGO83LHV8D" target="_blank" rel="noopener">TryHackMe Pre Security</a><span>February 2026</span></li>
+      <li><a href="https://www.credly.com/badges/f487f021-2fb4-4ae4-b478-fc3041f730cc/public_url" target="_blank" rel="noopener">CompTIA Tech+</a><span>June 2025</span></li>
+    </ul>
+    <p>I also finished Cisco's <a href="https://www.credly.com/badges/83d62b50-48ae-4101-be33-292fa92506cb/public_url" target="_blank" rel="noopener">Junior Cybersecurity Analyst path</a>, and I'm in the top 10% on TryHackMe with 64 rooms completed. Next up are CCNA, Security+, Network+ and A+, which I plan to take in 2027.</p>
   </section>
 
-  <section class="sec" id="skills">
-    <div class="wrap">
-      <div class="side"><h2>Skills</h2><p>Only tools I've used at work, in labs or in competition.</p></div>
-      <div>
-        <div class="skills">
-          <div><h3>Networking</h3><ul><li class="core">Cisco IOS command line</li><li class="core">VLANs and trunking</li><li class="core">Static routing</li><li class="core">Subnetting</li><li class="core">Packet Tracer</li><li>Port security and SSH</li><li>DHCP and DNS</li><li>Wireshark</li><li>Wireless access points</li></ul></div>
-          <div><h3>Security</h3><ul><li class="core">System hardening</li><li>Windows and Linux defense</li><li>Nmap</li><li>Metasploit</li><li>CTF forensics, OSINT, web</li></ul></div>
-          <div><h3>Systems and code</h3><ul><li class="core">Windows</li><li class="core">Linux</li><li class="core">Hardware repair</li><li class="core">Raspberry Pi</li><li>VMware and Proxmox</li><li>Java, from AP CSA</li><li>Python, learning</li></ul></div>
-        </div>
-        <p class="key"><b>Bold</b> marks what I'm strongest at.</p>
-      </div>
-    </div>
+  <section data-view id="skills">
+    <h2>What I use, and what I'm still learning.</h2>
+    <p><b>Networking:</b> Cisco IOS, VLANs and trunking, static routing, subnetting and troubleshooting.</p>
+    <p><b>Security:</b> Windows and Linux hardening, fixing vulnerabilities, switch port security and SSH-only access.</p>
+    <p><b>Still learning:</b> Wireshark, Nmap, Metasploit, DHCP and DNS, VMware, Proxmox, Raspberry Pi, Java and Python.</p>
   </section>
 
-  <section class="sec about" id="about">
-    <div class="wrap">
-      <div class="side"><h2>About</h2><p>Brooklyn, New York. English and Bangla.</p></div>
-      <div>
-        <p>I'm going into networking first, then deeper into security. I want to understand every layer in depth, not just enough to pass the exam.</p>
-        <p>That's why I learn by building. I rebuild my Packet Tracer labs on real Cisco hardware, I spend my school days fixing whatever breaks, and I'm my CyberPatriot team's go-to person for anything Cisco.</p>
-        <ol class="path">
-          <li class="now"><b>Now: student and IT technician</b><span>Supporting my school's devices and studying for CCNA and Security+</span></li>
-          <li><b>Next: network engineer</b><span>Designing, configuring and troubleshooting production networks</span></li>
-          <li><b>In 5 to 10 years: senior network engineer</b><span>At a top company, possibly moving into security engineering</span></li>
-          <li><b>Long term: CTO or CISO</b><span>Leading technology and security for an organization</span></li>
-        </ol>
-      </div>
-    </div>
+  <section data-view id="work">
+    <h2>I help keep a whole school online.</h2>
+    <p>I've worked in IT support with Cisco NetRiders at my high school since 2024. I close 15 or more tickets a week and have set up more than 500 laptops. Day to day, I:</p>
+    <ul class="tasks">
+      <li>Roll out system updates and security patches</li>
+      <li>Track down IP conflicts, dead connections and bad access points</li>
+      <li>Keep track of every device and who has it</li>
+      <li>Build and test Ethernet cables, and replace failed parts</li>
+    </ul>
+    <p>I've also led a hands-on Linux debugging lab for New York City principals and teachers.</p>
   </section>
 
-  <section class="sec" id="contact" style="border-bottom:0">
-    <div class="wrap">
-      <div class="side"><h2>Contact</h2><p>For internships, mentoring or anything networking. I reply by email.</p></div>
-      <div>
-        <a class="mail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sudiptohalder505@gmail.com" target="_blank" rel="noopener">sudiptohalder505@gmail.com</a>
-        <div class="elsewhere">
-          <a href="https://www.linkedin.com/in/sudipto-halder-06039a343/" target="_blank" rel="noopener">LinkedIn</a>
-          <a href="https://github.com/2Sudipto" target="_blank" rel="noopener">GitHub</a>
-          <a href="https://www.credly.com/users/sudipto-halder.95151db9" target="_blank" rel="noopener">Credly</a>
-          <a href="assets/resume/Sudipto_Halder_Resume.pdf" download>Resume (PDF)</a>
-        </div>
-        <form id="form" novalidate>
-          <div class="row2">
-            <div class="field"><label for="n">Your name</label><input id="n" name="name" autocomplete="name" required><p class="err">Add your name.</p></div>
-            <div class="field"><label for="e">Your email</label><input id="e" name="email" type="email" autocomplete="email" required><p class="err">Add an email I can reply to.</p></div>
-          </div>
-          <div class="field"><label for="m">Message</label><textarea id="m" name="message" required></textarea><p class="err">Write a short message.</p></div>
-          <input class="hp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true">
-          <div><button class="btn solid" type="submit">Send message</button></div>
-          <p class="status" id="status" role="status"></p>
-        </form>
-      </div>
+  <section data-view id="contact">
+    <h2>Hiring for networking or security?</h2>
+    <p>I'm in the Class of 2027 at Thomas A. Edison CTE High School in Queens, with a 96+ GPA, and I'm looking for an internship in NYC.</p>
+    <a class="mail" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=sudiptohalder505@gmail.com" target="_blank" rel="noopener">sudiptohalder505<wbr>@gmail.com</a>
+    <div class="links">
+      <a href="assets/resume/Sudipto_Halder_Resume.pdf">Resume</a>
+      <a href="https://www.linkedin.com/in/sudipto-halder-06039a343/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://github.com/2Sudipto" target="_blank" rel="noopener">GitHub</a>
     </div>
   </section>
 </main>
 
-<footer><div class="wrap"><span>Sudipto Halder, Brooklyn, New York</span><span>Built by hand in HTML and CSS</span></div></footer>
-
-<script src="assets/js/config.js"></script>
-<script src="assets/js/site.js?v=3"></script>
+<script type="module" src="assets/js/rack.js?v=2"></script>
 </body>
 </html>
